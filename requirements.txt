@@ -1,0 +1,5 @@
+flet>=1.1.2
+flet-desktop>=1.1.2
+pandas>=2.0.0
+qdrant-client>=1.7.0
+sentence-transformers>=2.2.0
